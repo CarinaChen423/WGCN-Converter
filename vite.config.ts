@@ -9,6 +9,9 @@ export default defineConfig(({mode}) => {
     plugins: [react(), tailwindcss()],
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
+    server: {
+    allowedHosts: ['wgcn-converter.onrender.com'],
+    host: '0.0.0.0',
     },
     resolve: {
       alias: {
